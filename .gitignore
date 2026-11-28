@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Uploaded files
+data/uploads/*
+!data/uploads/.gitkeep
+
+# Generated reports
+reports/*
+!reports/.gitkeep
+
+# Model cache
+.cache/
+models/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store

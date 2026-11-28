@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+streamlit
+python-multipart
+pydantic
+pydantic-settings
+python-dotenv
+pymupdf
+pillow
+numpy
+torch
+transformers
+accelerate
+requests
+pytest
