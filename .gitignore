@@ -17,7 +17,7 @@ reports/*
 
 # Model cache
 .cache/
-models/
+/models/
 
 # IDE
 .vscode/
